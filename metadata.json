@@ -1,0 +1,8 @@
+{
+  "name": "FlowAI",
+  "description": "A modern AI Text-to-Video simulator similar to Google Flow. Supports voiceovers, backmusic, histories, custom credits, and admin manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

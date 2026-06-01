@@ -1,0 +1,101 @@
+package com.example.utils
+
+object LanguageManager {
+    private val translationsEN = mapOf(
+        "app_tagline" to "AI Text-to-Video Studio",
+        "prompt_placeholder" to "Describe the video you want to generate (e.g., 'A neon butterfly landing on a wet rose petal in slow motion, cinematic cyber aesthetics' ...)",
+        "generate_btn" to "Generate Video",
+        "generating_status" to "Directing Scene...",
+        "credits_remaining" to "Credits Remaining",
+        "credits_shortage" to "Insufficient credits! Please claim more in the Admin panel.",
+        "style_label" to "Visual Style",
+        "duration_label" to "Duration",
+        "music_label" to "Ambient Music",
+        "language_label" to "Language / భాష",
+        "voice_label" to "Narrator Voice",
+        "recent_title" to "Creation History Gallery",
+        "nav_create" to "Create",
+        "nav_history" to "Gallery",
+        "nav_admin" to "Admin",
+        "nav_profile" to "Profile",
+        "admin_title" to "Admin Workspace Control",
+        "admin_desc" to "Manage generation credits, active user logs, and simulation states.",
+        "admin_users_list" to "Database Registered Users",
+        "add_credits" to "Grant Credits",
+        "reset_credits" to "Set Credits to 100",
+        "role_label" to "Access Level",
+        "logout" to "Disconnect",
+        "preview_title" to "Director Preview Monitor",
+        "download_btn" to "Download Video (MP4)",
+        "downloaded_toast" to "Successfully downloaded to Gallery! /sdcard/Movies/FlowAI_",
+        "delete_btn" to "Delete Clip",
+        "voiceover_panel" to "Voiceover Narrator Script",
+        "storyboard_panel" to "Scene Cinematography Storyboard",
+        "prompt_required" to "Please enter a visual text prompt first",
+        "claim_free_credits" to "Claim Daily Credits",
+        "cost_disclaimer" to "Each generation uses exactly 10 credits.",
+        "style_cinematic" to "Cinematic",
+        "style_anime" to "Anime",
+        "style_realistic" to "Realistic",
+        "style_cartoon" to "Cartoon",
+        "style_3d" to "3D",
+        "music_ambient" to "Dreamy Ambient",
+        "music_electronic" to "Pulse Electronic",
+        "music_cinematic" to "Epic Cinematic",
+        "music_orchestral" to "Symphonic Brass",
+        "music_lofi" to "Warm Lofi Beats"
+    )
+
+    private val translationsTE = mapOf(
+        "app_tagline" to "AI టెక్స్ట్-టు-వీడియో స్టూడియో",
+        "prompt_placeholder" to "మీరు సృష్టించాలనుకుంటున్న వీడియోను వర్ణించండి (ఉదాహరణ: 'నెమ్మదిగా వికసిస్తున్న పద్మం, చుట్టూ మంచు బిందువులు, సినమాటిక్ వెలుతురు' ...)",
+        "generate_btn" to "వీడియోను సిద్ధం చేయి",
+        "generating_status" to "రూపకల్పన జరుగుతోంది...",
+        "credits_remaining" to "మిగిలి ఉన్న క్రెడిట్స్",
+        "credits_shortage" to "తగినన్ని క్రెడిట్‌లు లేవు! దయచేసి నిర్వాహక ప్యానెల్‌లో పొందండి.",
+        "style_label" to "చిత్తరువు శైలి (స్టైల్)",
+        "duration_label" to "సమయం (వ్యవధి)",
+        "music_label" to "నేపథ్య సంగీతం",
+        "language_label" to "భాష / Language",
+        "voice_label" to "నరేటర్ వాయిస్",
+        "recent_title" to "సృష్టించిన వీడియోల చరిత్ర",
+        "nav_create" to "సృష్టించు",
+        "nav_history" to "గ్యాలరీ",
+        "nav_admin" to "నిర్వాహకుడు",
+        "nav_profile" to "ప్రొఫైల్",
+        "admin_title" to "నిర్వాహక నియంత్రణ ప్యానెల్",
+        "admin_desc" to "వినియోగదారుల క్రెడిట్స్, వినియోగ లాగ్‌లు మరియు ఏపీఐ ఆప్షన్లను సెట్ చేయండి.",
+        "admin_users_list" to "నమోదైన సభ్యుల జాబితా",
+        "add_credits" to "క్రెడిట్స్ జోడించు",
+        "reset_credits" to "100 క్రెడిట్స్‌కు సెట్ చేయి",
+        "role_label" to "యాక్సెస్ స్థాయి",
+        "logout" to "లాగ్ అవుట్ చేయి",
+        "preview_title" to "డైరెక్టర్ ప్రివ్యూ స్క్రీన్",
+        "download_btn" to "వీడియో ఉచిత డౌన్‌లోడ్ (MP4)",
+        "downloaded_toast" to "నిల్వచేయబడింది! మార్గం: /sdcard/Movies/FlowAI_",
+        "delete_btn" to "వీడియోను తొలగించు",
+        "voiceover_panel" to "నేపథ్య వాయిస్ ఓవర్ కథనం",
+        "storyboard_panel" to "సినెమాటోగ్రఫీ సీన్ స్టోరీబోర్డ్",
+        "prompt_required" to "ముందుగా మీ వీడియో ప్రాంప్ట్ రాయండి",
+        "claim_free_credits" to "ఉచిత రోజువారీ క్రెడిట్స్ క్లెయిమ్ చేయి",
+        "cost_disclaimer" to "ప్రతి వీడియో సృష్టికి 10 క్రెడిట్లు ఖర్చవుతాయి.",
+        "style_cinematic" to "సినమాటిక్ శైలి",
+        "style_anime" to "యానిమే కార్టూన్",
+        "style_realistic" to "యదార్థ రూపు (రియలిస్టిక్)",
+        "style_cartoon" to "లఘుచిత్ర శైలి (కార్టూన్)",
+        "style_3d" to "త్రిමාණ దృశ్యం (3D)",
+        "music_ambient" to "ప్రశాంత ఆంబియంట్",
+        "music_electronic" to "ఉత్సాహవంతమైన ఎలక్ట్రానిక్",
+        "music_cinematic" to "సినమాటిక్ సాంగ్",
+        "music_orchestral" to "ఆర్కెస్ట్రా మేళవింపు",
+        "music_lofi" to "వార్మ్ లో-ఫై బిట్స్"
+    )
+
+    fun getString(key: String, language: String): String {
+        return if (language == "te") {
+            translationsTE[key] ?: translationsEN[key] ?: key
+        } else {
+            translationsEN[key] ?: key
+        }
+    }
+}
